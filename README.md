@@ -11,7 +11,7 @@ optimizar procesos y cadenas de suministro. Actualmente busco prácticas preprof
 ### 🎯 Sobre mí
 
 - 🎓 Ingeniería Industrial (UTEC) — becario integral de **Beca 18 – PRONABEC**.
-- 📊 Especialización en **Data Analytics**: PCA, clustering, regresión logística, visualización interactiva.
+- 📊 En camino a la especialización en **Data Analytics**: PCA, clustering, regresión logística, visualización interactiva.
 - 🏭 Interés en **Supply Chain Management**, mejora de procesos y analítica de operaciones.
 - 🌱 Aprendiendo continuamente sobre ciencia de datos y su aplicación al negocio.
 
